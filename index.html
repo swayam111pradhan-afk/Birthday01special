@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Husnara 🎀</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: Georgia, serif;
+      background: linear-gradient(135deg, #ffe5f0, #eee2ff, #e1f5ff);
+      overflow-x: hidden;
+      color: #a34e8a;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: clamp(48px, 12vw, 75px);
+      color: #d65d9c;
+      margin: 15px 0;
+      animation: pop 1.2s ease;
+    }
+
+    .cake {
+      font-size: 100px;
+      margin: 25px;
+      animation: bounce 2s infinite;
+    }
+
+    p {
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 16px 30px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(90deg, #ed91bd, #b78ae8);
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+
+    #message {
+      display: none;
+      background: #ffffffbb;
+      border-radius: 20px;
+      padding: 25px;
+      margin-top: 30px;
+      animation: pop 1s ease;
+    }
+
+    .show {
+      display: block !important;
+    }
+
+    .heart {
+      position: fixed;
+      top: -30px;
+      animation: fall 4s linear forwards;
+      pointer-events: none;
+    }
+
+    @keyframes bounce {
+      50% { transform: translateY(-15px); }
+    }
+
+    @keyframes pop {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+    /* Husnara's Photo Frame */
+
+.photo-frame {
+  display: inline-block;
+  background: white;
+  padding: 12px 12px 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px #d88ab988;
+  transform: rotate(-3deg);
+  margin: 25px auto;
+  animation: photoAppear 1.5s ease;
+}
+
+.photo-frame img {
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.photo-frame p {
+  margin-top: 15px;
+  color: #d65d9c;
+  font-size: 16px;
+}
+
+@keyframes photoAppear {
+  from {
+    opacity: 0;
+    transform: translateY(30px) rotate(0deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(-3deg);
+  }
+}
+  </style>
+  
+</head>
+
+<body>
+  <div class="container">
+    <p>A special day for someone special 💗</p>
+
+    <h1>Husnara 🎀</h1>
+
+<div class="photo-frame"><img src="images/photo1.jpg" alt="Husnara"><p>🌸 Our birthday star 🌸</p></div>
+
+
+    <p>Today is all about you! 🌸</p>
+<div class="photo-frame"><img src="images/photo2.jpg" alt="Husnara"><p>🎀 A day to remember 🎀</p></div>
+
+    <div class="cake">🎂</div>
+
+    <p>Make a wish, birthday girl ✨</p>
+
+    <button onclick="surprise()">
+      💌 Open Your Surprise
+    </button>
+
+    <div id="message">
+      <h2>Dear Husnara 💗</h2>
+      <br>
+<p>Happy Birthday! 🥳 May this year bring you big smiles, good friends and lots of happy surprises.</p><br>
+<p>May you learn things you love, feel brave enough to try new ones, and be proud of how far you've come. 🌷</p><br>
+<p>May your days be bright, your worries small and your slice of cake extra large. 🍰</p><br>
+<h2>Keep Shining! ✨</h2>
+<p>With warm birthday wishes</p>
+    </div>
+  </div>
+  <script>
+    function surprise() {
+      document.getElementById("message").classList.add("show");
+
+      for (let i = 0; i < 100; i++) {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = ["💗", "💖", "✨", "🌸", "🎉"][
+          Math.floor(Math.random() * 5)
+        ];
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = "20px";
+        heart.style.animationDuration = (2 + Math.random() * 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 5000);
+      }
+    }
+  </script>
+</body>
+</html>
